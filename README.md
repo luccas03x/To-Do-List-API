@@ -1,4 +1,4 @@
-<h1 align="center">✅ Todo List API</h1>
+<h1 align="center">✅ To Do List API</h1>
 
 <p align="center">
   API de lista de tarefas: cada pessoa cria a sua conta e cadastra, lista e atualiza as próprias tarefas, com login por usuário e senha. Feita em Java com Spring Boot.
