@@ -84,7 +84,7 @@ Para publicar como nas aulas, crie um **Web Service** no [Render](https://render
 
 ## 🔧 O que eu mudei nesta revisão
 
-Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas. As rotas, os campos e as mensagens continuam os mesmos.
+Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas.
 
 **Autenticação e usuários**
 
