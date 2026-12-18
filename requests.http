@@ -1,0 +1,41 @@
+# Requisições de exemplo para a extensão REST Client do VS Code.
+# Clique em "Send Request" em cima de cada uma.
+# Para usar com o deploy, troque o endereço abaixo pelo do Render.
+
+@baseUrl = http://localhost:8080
+
+### Cadastrar usuário
+POST {{baseUrl}}/users/
+Content-Type: application/json
+
+{
+  "name": "Dani Leão",
+  "username": "danieleleao",
+  "password": "12345"
+}
+
+### Cadastrar tarefa (as datas precisam estar no futuro)
+POST {{baseUrl}}/tasks/
+Content-Type: application/json
+Authorization: Basic danieleleao:12345
+
+{
+  "description": "Tarefa para gravar aula de Spring Boot",
+  "title": "Gravação de aula",
+  "priority": "ALTA",
+  "startAt": "2030-10-06T12:30:00",
+  "endAt": "2030-10-06T15:30:00"
+}
+
+### Listar as tarefas do usuário
+GET {{baseUrl}}/tasks/
+Authorization: Basic danieleleao:12345
+
+### Atualizar uma tarefa (coloque o id que voltou no cadastro)
+PUT {{baseUrl}}/tasks/COLOQUE-O-ID-AQUI
+Content-Type: application/json
+Authorization: Basic danieleleao:12345
+
+{
+  "title": "Gravação de aula de Java"
+}
