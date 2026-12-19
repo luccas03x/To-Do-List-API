@@ -45,6 +45,17 @@ Como o código está organizado (dentro de `src/main/java/br/com/danieleleao/tod
 - **Validações**: usuário repetido, datas no passado, data de início depois da data de término e título com mais de 50 caracteres voltam `400` com uma mensagem explicando o erro
 - **Banco H2 em memória**, com o console em `http://localhost:8080/h2-console` (JDBC URL `jdbc:h2:mem:todolist`, usuário e senha `admin`). Os dados somem quando a API é desligada
 
+## 🛠️ Tecnologias
+
+- Java 17
+- [Spring Boot](https://spring.io/projects/spring-boot) (Spring Web, Spring Data JPA e DevTools)
+- [H2 Database](https://www.h2database.com/) (banco em memória)
+- [Lombok](https://projectlombok.org/)
+- [BCrypt](https://github.com/patrickfav/bcrypt) (criptografia das senhas)
+- Maven
+- Docker e [Render](https://render.com/) (deploy)
+- Apidog (testes das rotas)
+
 ## ▶️ Como executar
 
 Precisa ter instalado o **Java 17, 21 ou 25** (JDK). Não precisa instalar o Maven: o `mvnw` baixa ele sozinho na primeira vez.
@@ -109,17 +120,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Atualizei o Spring Boot da versão 3.1.3 para a 3.5** e fixei o Lombok numa versão que funciona com o Java 17 até o 25. O Lombok da aula não compila nos Java mais novos e, a partir do Java 23, o Maven só roda o Lombok se ele estiver configurado como annotation processor no `pom.xml`, o que também foi feito.
 - **O Dockerfile usava a imagem `openjdk`**, que foi descontinuada. Agora o build usa a imagem do Maven com o Java 17 e a API roda na imagem `eclipse-temurin`. Também criei o `.dockerignore`.
 - **Adicionei o `mvnw`**, para rodar o projeto sem instalar o Maven, e o `requests.http` com as requisições de exemplo.
-
-## 🛠️ Tecnologias
-
-- Java 17
-- [Spring Boot](https://spring.io/projects/spring-boot) (Spring Web, Spring Data JPA e DevTools)
-- [H2 Database](https://www.h2database.com/) (banco em memória)
-- [Lombok](https://projectlombok.org/)
-- [BCrypt](https://github.com/patrickfav/bcrypt) (criptografia das senhas)
-- Maven
-- Docker e [Render](https://render.com/) (deploy)
-- Apidog (testes das rotas)
 
 ## 🧠 O que eu aprendi
 
